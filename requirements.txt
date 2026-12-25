@@ -1,1 +1,5 @@
-streamlit>=1.69`nstreamlit-js-eval`ngoogle-genai>=2.25.0`ngTTS`nrequests
+streamlit>=1.69
+streamlit-js-eval
+google-genai>=2.25.0
+gTTS
+requests
