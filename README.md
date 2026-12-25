@@ -1,0 +1,1 @@
+# Mein Kahan Hoon (??? ???? ???)`n`nLatest Urdu/Pashto location, route, voice navigation and question assistant.`n`n## Run`n`n1. Install dependencies: `pip install -r requirements.txt``n2. Add `GEMINI_API_KEY` to `.streamlit/secrets.toml`.`n3. Run: `streamlit run app.py``n`nAdd Streamlit secrets through the Cloud app settings rather than committing credentials.
